@@ -1,0 +1,17 @@
+-- opening/ending lyrics --
+
+we want to reuse effort, this section explains how
+
+(this method does not need a separate copy of OP/ED video)
+
+time it in any episode, then offset can be determined by:
+
+  time pos of first lyric line - time pos of first lyric line in template
+
+save lyric lines in a separate ass/srt file
+
+(tip: prepend music note symbol to start of every lryic line in aegisub's menu)
+
+then write the offset as starting time in Manifest File (ja_subify)
+
+TODO: this should be documented in ja_subify itself
