@@ -1,0 +1,48 @@
+this file might be used as a refernece when picking up this project after a period of time so you have forgotten these points and need/want to recall again.
+
+this is not an authoritative guideline, it may change at any time according to changing need or whatever is handy or if there is better ways.
+
+try first to copy the style that existing files uses instead of reading this long shit
+
+
+-- plans --
+
+to be fed into ja_subify to add rubi text.
+
+need time-post-processing in aegisub first.
+
+then convert ass into srt before feeding into ja_subify.
+
+sub should contain bare minimum natural transcription needed to understand show, but should also be ensured to make sense to any native speaker
+
+save opening/ending lyrics into separate files and import them in manifest file for exporting
+
+remember our sub does not need to be perfect while trying best to be useful
+
+beginners may need to extract kanjis appeared in the show to look up, maybe save those into a separate file in future.
+
+always time against the best version available (like BD)
+
+
+-- ideas --
+
+dont use ai or other automated method to generate timing, transcription or text layouts and then fix them. create everything from scratch, this prevents taking bad input.
+
+
+-- guidelines or tips --
+
+to save some effort, skip beginner phrases like watashi, tadaima, ...
+
+to improve experience, insert \N to break long lines at an appropriate boundary. cannot have more than one \N and try to avoid conflicts (this is for reducing space that covers screen)
+
+use common word forms
+
+kids uses childish word forms. make personality of each character consistent
+
+transcribe things you have seen before in native contents, use your experience to determine if it looks right. dont invent anything yourself
+
+dont overuse punctuation, currently allow exclamation and question mark
+
+limit use of sound effect or casual text representation unless you're good at utilizing them
+
+to avoid burnout, start subbing at any interesting time position, no need to start from beginning or chronologically. fill the holes any time later. do easier dialogues first. maybe also limit time allocated for subbing in a day or something.
