@@ -5,6 +5,9 @@ this is not an authoritative guideline, it may change at any time according to c
 try first to copy the style that existing files uses instead of reading this long shit
 
 
+TODO: we may want a new tool for subbing to replace aegisub, or extend ja_subify to add this function. but we need to use more aegisub until we have an idea about its pain points.
+
+
 -- plans --
 
 to be fed into ja_subify to add rubi text.
