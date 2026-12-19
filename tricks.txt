@@ -10,7 +10,7 @@ time it in any episode, then offset can be determined by:
 
 save lyric lines in a separate ass/srt file
 
-(tip: prepend music note symbol to start of every lryic line in aegisub's menu)
+~~(tip: prepend music note symbol to start of every lryic line in aegisub's menu)~~ EDIT: dont prepend any. dont pretend we're official subs.
 
 then write the offset as starting time in Manifest File (ja_subify)
 
