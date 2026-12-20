@@ -1,0 +1,1102 @@
+{
+  "lines": [
+    {
+      "end_time": "00:22:22,640",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "揺",
+                "reading": "ゆ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "れる"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "水面",
+                "reading": "みなも"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": " その"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "深",
+                "reading": "ふか"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "くに"
+          },
+          "type": 0,
+          "unfinished": false
+        }
+      ],
+      "lineno": 1,
+      "orig_line": "揺れる水面 その深くに",
+      "start_time": "00:22:19,300"
+    },
+    {
+      "end_time": "00:22:26,290",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "青",
+                "reading": "あお"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "い"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "宇",
+                "reading": "う"
+              },
+              {
+                "base": "宙",
+                "reading": "ちゅう"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "映",
+                "reading": "うつ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "ってたね"
+          },
+          "type": 0,
+          "unfinished": false
+        }
+      ],
+      "lineno": 2,
+      "orig_line": "青い宇宙映ってたね",
+      "start_time": "00:22:23,120"
+    },
+    {
+      "end_time": "00:22:29,800",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "未",
+                "reading": "み"
+              },
+              {
+                "base": "来",
+                "reading": "らい"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "…そしてまた"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "散",
+                "reading": "ち"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "っていく"
+          },
+          "type": 0,
+          "unfinished": false
+        }
+      ],
+      "lineno": 3,
+      "orig_line": "未来…そしてまた散っていく",
+      "start_time": "00:22:26,460"
+    },
+    {
+      "end_time": "00:22:33,910",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "季",
+                "reading": "き"
+              },
+              {
+                "base": "節",
+                "reading": "せつ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "覚",
+                "reading": "おぼ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "えている？"
+          },
+          "type": 0,
+          "unfinished": false
+        }
+      ],
+      "lineno": 4,
+      "orig_line": "季節覚えている？",
+      "start_time": "00:22:30,220"
+    },
+    {
+      "end_time": "00:22:41,570",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "私",
+                "reading": "わたし"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "たちは"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "運",
+                "reading": "うん"
+              },
+              {
+                "base": "命",
+                "reading": "めい"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "紡",
+                "reading": "つむ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "ぎながら"
+          },
+          "type": 0,
+          "unfinished": false
+        }
+      ],
+      "lineno": 5,
+      "orig_line": "私たちは運命紡ぎながら",
+      "start_time": "00:22:34,390"
+    },
+    {
+      "end_time": "00:22:46,710",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "その"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "糸",
+                "reading": "いと"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "がどこまで"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "続",
+                "reading": "つづ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "いてくのか"
+          },
+          "type": 0,
+          "unfinished": false
+        }
+      ],
+      "lineno": 6,
+      "orig_line": "その糸がどこまで続いてくのか",
+      "start_time": "00:22:41,930"
+    },
+    {
+      "end_time": "00:22:51,030",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "知",
+                "reading": "し"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "らないままで (ただそこに)"
+          },
+          "type": 0,
+          "unfinished": false
+        }
+      ],
+      "lineno": 7,
+      "orig_line": "知らないままで (ただそこに)",
+      "start_time": "00:22:46,880"
+    },
+    {
+      "end_time": "00:22:54,640",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "text": "inspiration"
+          },
+          "type": 0,
+          "unfinished": true
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": " "
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "喜",
+                "reading": "よろこ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "びとか"
+          },
+          "type": 0,
+          "unfinished": false
+        }
+      ],
+      "lineno": 8,
+      "orig_line": "inspiration 喜びとか",
+      "start_time": "00:22:51,280"
+    },
+    {
+      "end_time": "00:22:58,240",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "言",
+                "reading": "とこ"
+              },
+              {
+                "base": "葉",
+                "reading": "ば"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "を"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "分",
+                "reading": "わ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "かち"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "合",
+                "reading": "あ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "うたび"
+          },
+          "type": 0,
+          "unfinished": false
+        }
+      ],
+      "lineno": 9,
+      "orig_line": "言葉を分かち合うたび",
+      "start_time": "00:22:55,010"
+    },
+    {
+      "end_time": "00:23:02,080",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "ああ　いつか"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "終",
+                "reading": "お"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "わりの"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "日",
+                "reading": "ひ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "が"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "来",
+                "reading": "く"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "る"
+          },
+          "type": 0,
+          "unfinished": false
+        }
+      ],
+      "lineno": 10,
+      "orig_line": "ああ　いつか終わりの日が来る",
+      "start_time": "00:22:58,550"
+    },
+    {
+      "end_time": "00:23:05,870",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "そう"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "感",
+                "reading": "かん"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "じさせるよ"
+          },
+          "type": 0,
+          "unfinished": false
+        }
+      ],
+      "lineno": 11,
+      "orig_line": "そう感じさせるよ",
+      "start_time": "00:23:02,280"
+    },
+    {
+      "end_time": "00:23:09,770",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "text": "initialize"
+          },
+          "type": 0,
+          "unfinished": true
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": " その"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "扉",
+                "reading": "とびら"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "を"
+          },
+          "type": 0,
+          "unfinished": false
+        }
+      ],
+      "lineno": 12,
+      "orig_line": "initialize その扉を",
+      "start_time": "00:23:06,120"
+    },
+    {
+      "end_time": "00:23:13,490",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "開",
+                "reading": "あ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "ける"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "時",
+                "reading": "とき"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "が"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "来",
+                "reading": "く"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "るのだろう"
+          },
+          "type": 0,
+          "unfinished": false
+        }
+      ],
+      "lineno": 13,
+      "orig_line": "開ける時が来るのだろう",
+      "start_time": "00:23:10,120"
+    },
+    {
+      "end_time": "00:23:17,160",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "綺",
+                "reading": "き"
+              },
+              {
+                "base": "麗",
+                "reading": "れい"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "な"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "時",
+                "reading": "とき"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "を"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "閉",
+                "reading": "と"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "じ"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "込",
+                "reading": "こ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "めて"
+          },
+          "type": 0,
+          "unfinished": false
+        }
+      ],
+      "lineno": 14,
+      "orig_line": "綺麗な時を閉じ込めて",
+      "start_time": "00:23:13,670"
+    },
+    {
+      "end_time": "00:23:21,000",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "湖",
+                "reading": "みずうみ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "に"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "沈",
+                "reading": "しず"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "めたの"
+          },
+          "type": 0,
+          "unfinished": false
+        }
+      ],
+      "lineno": 15,
+      "orig_line": "湖に沈めたの",
+      "start_time": "00:23:17,480"
+    },
+    {
+      "end_time": "00:23:24,710",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "だけど"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "私",
+                "reading": "わたし"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "平",
+                "reading": "へい"
+              },
+              {
+                "base": "気",
+                "reading": "き"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "だよと"
+          },
+          "type": 0,
+          "unfinished": false
+        }
+      ],
+      "lineno": 16,
+      "orig_line": "だけど私平気だよと",
+      "start_time": "00:23:21,270"
+    },
+    {
+      "end_time": "00:23:30,260",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "星",
+                "reading": "ほし"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "の"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "便",
+                "reading": "たよ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "りに"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "綴",
+                "reading": "つづ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "る"
+          },
+          "type": 0,
+          "unfinished": false
+        }
+      ],
+      "lineno": 17,
+      "orig_line": "星の便りに綴る",
+      "start_time": "00:23:25,040"
+    }
+  ],
+  "version": 0
+}
