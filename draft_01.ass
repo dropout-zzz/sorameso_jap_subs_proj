@@ -15,8 +15,8 @@ Video File: video_01.mp4
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.500000
-Scroll Position: 39
-Active Line: 47
+Scroll Position: 66
+Active Line: 73
 Video Position: 22763
 
 [V4+ Styles]
@@ -72,6 +72,32 @@ Dialogue: 0,0:07:12.05,0:07:12.74,Default,,0,0,0,,よろしくな
 Dialogue: 0,0:07:16.78,0:07:18.57,Default,,0,0,0,,１人でなんてしないから
 Dialogue: 0,0:07:19.15,0:07:21.20,Default,,0,0,0,,絶対にお断りなんだから！
 Dialogue: 0,0:07:29.47,0:07:30.30,Default,,0,0,0,,次は…
+Dialogue: 0,0:11:31.88,0:11:33.72,Default,,0,0,0,,今更 何をしに戻ってきたの？
+Dialogue: 0,0:11:39.14,0:11:39.28,Default,,0,0,0,,あれ？
+Dialogue: 0,0:11:43.68,0:11:44.24,Default,,0,0,0,,私？
+Dialogue: 0,0:11:55.81,0:11:56.64,Default,,0,0,0,,キラーン
+Dialogue: 0,0:12:04.39,0:12:05.37,Default,,0,0,0,,ノエル
+Dialogue: 0,0:12:05.65,0:12:07.36,Default,,0,0,0,,がんばる！
+Dialogue: 0,0:12:11.81,0:12:12.48,Default,,0,0,0,,やるよ
+Dialogue: 0,0:12:45.36,0:12:46.95,Default,,0,0,0,,もう びっくりした
+Dialogue: 0,0:12:46.95,0:12:47.59,Default,,0,0,0,,ほらな
+Dialogue: 0,0:12:47.91,0:12:49.03,Default,,0,0,0,,やっぱりダメだった
+Dialogue: 0,0:12:53.54,0:12:55.36,Default,,0,0,0,,わたしはたのしかったけど
+Dialogue: 0,0:12:55.85,0:12:57.05,Default,,0,0,0,,ドキドキしちゃった
+Dialogue: 0,0:13:02.46,0:13:02.97,Default,,0,0,0,,待って！
+Dialogue: 0,0:13:05.14,0:13:06.31,Default,,0,0,0,,帰らないの？
+Dialogue: 0,0:13:06.96,0:13:07.90,Default,,0,0,0,,もう１回だけ
+Dialogue: 0,0:13:08.44,0:13:10.96,Default,,0,0,0,,もう遅いし 積もる前に帰らないと
+Dialogue: 0,0:13:11.32,0:13:12.82,Default,,0,0,0,,また今度ね
+Dialogue: 0,0:13:20.29,0:13:20.97,Default,,0,0,0,,帰ろ？
+Dialogue: 0,0:13:21.94,0:13:22.39,Default,,0,0,0,,あの
+Dialogue: 0,0:13:23.08,0:13:23.60,Default,,0,0,0,,わたしね
+Dialogue: 0,0:13:24.32,0:13:24.88,Default,,0,0,0,,もうすぐ
+Dialogue: 0,0:13:27.10,0:13:27.88,Default,,0,0,0,,どうしたの？
+Dialogue: 0,0:13:32.75,0:13:33.56,Default,,0,0,0,,また今度ね
+Dialogue: 0,0:13:34.36,0:13:34.61,Default,,0,0,0,,うん
+Dialogue: 0,0:13:43.36,0:13:44.00,Default,,0,0,0,,わたしね
+Dialogue: 0,0:13:46.83,0:13:47.49,Default,,0,0,0,,引っ越すの
 Dialogue: 0,0:15:49.40,0:15:50.93,Default,,0,0,0,,今日は悪かったな
 Dialogue: 0,0:15:51.50,0:15:52.55,Default,,0,0,0,,急に出ていって
 Dialogue: 0,0:15:53.05,0:15:53.60,Default,,0,0,0,,お父さん
