@@ -15,7 +15,9 @@ Video File: video_01.mp4
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.500000
-Video Position: 22653
+Scroll Position: 27
+Active Line: 33
+Video Position: 22763
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -23,6 +25,39 @@ Style: Default,Rounded M+ 1p,57,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:04:13.52,0:04:14.48,Default,,0,0,0,,おはよう お父さん
+Dialogue: 0,0:04:16.75,0:04:17.84,Default,,0,0,0,,よく眠れたか？
+Dialogue: 0,0:04:18.44,0:04:22.23,Default,,0,0,0,,あまり 荷解きの途中で\Nいつの間にか寝ちゃって
+Dialogue: 0,0:04:23.46,0:04:25.53,Default,,0,0,0,,長旅だったからな 無理もない
+Dialogue: 0,0:04:26.06,0:04:28.16,Default,,0,0,0,,朝ごはんまだでしょ？\Nいま作るから
+Dialogue: 0,0:04:30.92,0:04:33.04,Default,,0,0,0,,昨日 ちゃんと\N買っておけばよかった…
+Dialogue: 0,0:04:34.63,0:04:36.12,Default,,0,0,0,,うん これは使える
+Dialogue: 0,0:04:52.58,0:04:53.35,Default,,0,0,0,,お父さん！
+Dialogue: 0,0:04:55.09,0:04:56.45,Default,,0,0,0,,今日の予定の話し！
+Dialogue: 0,0:05:12.21,0:05:12.96,Default,,0,0,0,,あれ？
+Dialogue: 0,0:05:17.13,0:05:18.92,Default,,0,0,0,,つっかえてるぞ こはる
+Dialogue: 0,0:05:23.66,0:05:24.87,Default,,0,0,0,,手が増えてるぞ
+Dialogue: 0,0:05:25.48,0:05:27.13,Default,,0,0,0,,あと 俺は客じゃない
+Dialogue: 0,0:05:27.77,0:05:28.90,Default,,0,0,0,,それは残念
+Dialogue: 0,0:05:29.52,0:05:31.85,Default,,0,0,0,,お前のところ\N従業員はいないのか
+Dialogue: 0,0:05:32.18,0:05:35.19,Default,,0,0,0,,ほら わたしって看板娘だから
+Dialogue: 0,0:05:35.59,0:05:37.18,Default,,0,0,0,,このくらいやらないと
+Dialogue: 0,0:05:38.90,0:05:42.14,Default,,0,0,0,,看板娘っていうのは\N看板担当って意味じゃないぞ
+Dialogue: 0,0:05:43.34,0:05:44.26,Default,,0,0,0,,何か言った？
+Dialogue: 0,0:05:47.85,0:05:48.66,Default,,0,0,0,,代われ
+Dialogue: 0,0:05:56.48,0:05:58.28,Default,,0,0,0,,ありがとう 湊太
+Dialogue: 0,0:06:02.23,0:06:03.57,Default,,0,0,0,,この円盤まんじゅうって
+Dialogue: 0,0:06:04.02,0:06:06.55,Default,,0,0,0,,昔 食ってた温泉まんじゅうと\N何が違うんだ？
+Dialogue: 0,0:06:09.35,0:06:10.95,Default,,0,0,0,,見た目 かな？
+Dialogue: 0,0:06:12.40,0:06:13.29,Default,,0,0,0,,しかし
+Dialogue: 0,0:06:14.17,0:06:16.40,Default,,0,0,0,,あれのせいで お前も大変だな
+Dialogue: 0,0:06:17.14,0:06:18.54,Default,,0,0,0,,そんなことないよ
+Dialogue: 0,0:06:18.89,0:06:21.20,Default,,0,0,0,,おかげでお客さん増えたわけだし
+Dialogue: 0,0:06:21.50,0:06:23.89,Default,,0,0,0,,いろんなお客さんと話すの たのしいから
+Dialogue: 0,0:06:25.52,0:06:27.74,Default,,0,0,0,,せっかくの夏休み\Nだっていうのになあ
+Dialogue: 0,0:06:28.32,0:06:30.89,Default,,0,0,0,,お店の手伝いは\N子供の頃からだよ
+Dialogue: 0,0:06:35.32,0:06:36.11,Default,,0,0,0,,それでも
+Dialogue: 0,0:06:37.20,0:06:39.54,Default,,0,0,0,,あのとき変わったのは\N確かだよな
 Dialogue: 0,0:15:49.40,0:15:50.93,Default,,0,0,0,,今日は悪かったな
 Dialogue: 0,0:15:51.50,0:15:52.55,Default,,0,0,0,,急に出ていって
 Dialogue: 0,0:15:53.05,0:15:53.60,Default,,0,0,0,,お父さん
