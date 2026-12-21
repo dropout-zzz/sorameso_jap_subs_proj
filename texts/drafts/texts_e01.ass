@@ -14,8 +14,8 @@ Audio File: ../../video/video_01.mp4
 Video File: ../../video/video_01.mp4
 Video AR Mode: 4
 Video AR Value: 1.777778
-Video Zoom Percent: 0.500000
-Video Position: 29853
+Video Zoom Percent: 0.625000
+Video Position: 1913
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -23,4 +23,5 @@ Style: Default,Rounded M+ 1p,57,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:17.14,0:01:19.81,Default,,0,0,0,,円盤の町 霧弥湖へようこそ
 Dialogue: 0,0:20:42.68,0:20:45.14,Default,,0,0,0,,立入禁止
