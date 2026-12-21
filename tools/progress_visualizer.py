@@ -808,23 +808,44 @@ class SubtitleTracker(QMainWindow):
             return
 
         try:
+            project_path = Path(path).resolve()
+
             ranges = parse_ranges(
                 self.ranges_edit.toPlainText()
             )
 
+            ass_path = None
+
+            if self.ass_path:
+                ass_path = Path(self.ass_path).resolve()
+
+                try:
+                    ass_path = str(
+                        ass_path.relative_to(project_path.parent)
+                    )
+                except ValueError:
+                    # ASS file is outside the project directory.
+                    # Store a relative path using .. where necessary.
+                    ass_path = Path(
+                        __import__("os").path.relpath(
+                            ass_path,
+                            project_path.parent,
+                        )
+                    ).as_posix()
+
             data = {
                 "duration": self.duration,
                 "completed": ranges,
-                "ass_path": self.ass_path,
+                "ass_path": ass_path,
             }
 
-            Path(path).write_text(
+            project_path.write_text(
                 json.dumps(data, indent=2),
                 encoding="utf-8",
             )
 
             self.status.setText(
-                f"Project saved: {path}"
+                f"Project saved: {project_path}"
             )
 
         except Exception as e:
@@ -846,8 +867,10 @@ class SubtitleTracker(QMainWindow):
             return
 
         try:
+            project_path = Path(path).resolve()
+
             data = json.loads(
-                Path(path).read_text(encoding="utf-8")
+                project_path.read_text(encoding="utf-8")
             )
 
             self.duration = int(data["duration"])
@@ -868,22 +891,37 @@ class SubtitleTracker(QMainWindow):
                 format_time(self.duration)
             )
 
-            self.ass_path = data.get("ass_path")
+            stored_ass_path = data.get("ass_path")
 
-            if self.ass_path and Path(self.ass_path).exists():
-                text = Path(self.ass_path).read_text(
-                    encoding="utf-8-sig"
-                )
-                self.subtitles = list(
-                    dropout_parse_ass(text)
-                )
-            else:
-                self.subtitles = []
+            self.ass_path = None
+            self.subtitles = []
+
+            if stored_ass_path:
+                ass_path = (
+                    project_path.parent / stored_ass_path
+                ).resolve()
+
+                if ass_path.exists():
+                    text = ass_path.read_text(
+                        encoding="utf-8-sig"
+                    )
+
+                    self.subtitles = list(
+                        dropout_parse_ass(text)
+                    )
+
+                    self.ass_path = str(ass_path)
+                else:
+                    QMessageBox.warning(
+                        self,
+                        "ASS file not found",
+                        f"Could not find ASS file:\n{ass_path}",
+                    )
 
             self.refresh()
 
             self.status.setText(
-                f"Project loaded: {path}"
+                f"Project loaded: {project_path}"
             )
 
         except Exception as e:

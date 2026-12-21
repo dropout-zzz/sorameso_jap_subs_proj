@@ -10,14 +10,13 @@ PlayResX: 1920
 PlayResY: 1080
 
 [Aegisub Project Garbage]
-Audio File: /mnt/mydata/sorameso-sub-proj/video_01.mp4
-Video File: /mnt/mydata/sorameso-sub-proj/video_01.mp4
+Audio File: ../video/video_01.mp4
+Video File: ../video/video_01.mp4
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.500000
 Scroll Position: 8
 Active Line: 16
-Video Position: 33680
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
