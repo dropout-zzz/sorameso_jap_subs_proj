@@ -27,6 +27,19 @@ beginners may need to extract kanjis appeared in the show to look up, maybe save
 always time against the best version available (like BD)
 
 
+-- workflow --
+
+use aegisub to create initial timing, transcription, text layouting
+
+and do the dialogue separation properly (i.e. breaking long dialogues into separate subtitle lines at correct boundaries, see more in `tricks.txt`)
+
+then use ja_subify to annotate with rubi texts
+
+finally export with lyrics using a Manfiest File
+
+the exported .ass can be shipped or used for burning
+
+
 -- ideas --
 
 dont use ai or other automated method to generate timing, transcription or text layouts and then fix them. create everything from scratch, this prevents taking bad input.
