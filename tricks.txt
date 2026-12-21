@@ -1,3 +1,17 @@
+-- breaking long continuous dialogues --
+
+[1]:
+break at boundary where significant new "information" is introduced,
+so that there will be no single subtitle spoiling new information too fast
+
+try to avoid creating too many short subtitles near each other
+it gives bad experience
+try to merge them with next dialogue when compatible with previous point[1] and next point[2]
+
+[2]:
+use multiple separate subtitles when there's speaker who leaving gaps while speaking (like hesitation, thinking)
+
+
 -- opening/ending lyrics --
 
 we want to reuse effort, this section explains how
