@@ -15,9 +15,9 @@ Video File: ../video/video_01.mp4
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.500000
-Scroll Position: 117
-Active Line: 120
-Video Position: 27899
+Scroll Position: 126
+Active Line: 130
+Video Position: 31611
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -155,7 +155,7 @@ Dialogue: 0,0:21:46.73,0:21:47.35,Default,,0,0,0,,今度は
 Dialogue: 0,0:21:48.75,0:21:51.01,Default,,0,0,0,,今度は ノエルが\N約束を果たす番
 Dialogue: 0,0:21:51.93,0:21:52.59,Default,,0,0,0,,約束？
 Dialogue: 0,0:21:54.10,0:21:55.91,Default,,0,0,0,,ノエルは\Nそのためにいるから
-Dialogue: 0,0:21:58.41,0:22:00.69,Default,,0,0,0,,あなたの願いを\N叶えるために
+Dialogue: 0,0:21:58.41,0:22:00.69,Default,,0,0,0,,あなたの願いを\Nかなえるために
 Dialogue: 0,0:23:33.59,0:23:35.33,Default,,0,0,0,,次回「そらのメソッド」
 Dialogue: 0,0:23:35.79,0:23:36.86,Default,,0,0,0,,“ふたりの約束”
 Dialogue: 0,0:23:37.41,0:23:38.25,Default,,0,0,0,,おたのしみに
