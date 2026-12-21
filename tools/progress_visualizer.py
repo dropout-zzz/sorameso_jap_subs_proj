@@ -1,3 +1,5 @@
+#!/usr/bin/env python
+
 # this program is authored by ChatGPT
 
 from __future__ import annotations
