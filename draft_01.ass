@@ -15,9 +15,9 @@ Video File: video_01.mp4
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.500000
-Scroll Position: 66
-Active Line: 73
-Video Position: 22763
+Scroll Position: 117
+Active Line: 122
+Video Position: 28075
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -147,7 +147,8 @@ Dialogue: 0,0:19:19.35,0:19:20.35,Default,,0,0,0,,ノエルが待ってるの
 Dialogue: 0,0:19:20.72,0:19:23.48,Default,,0,0,0,,それに みんなにも\Nちゃんとお別れしてないの
 Dialogue: 0,0:19:23.62,0:19:26.65,Default,,0,0,0,,フェリーの時間があるんだ\N母さんを困らせるな
 Dialogue: 0,0:19:28.39,0:19:30.48,Default,,0,0,0,,すぐ この町に戻ってくる？
-Dialogue: 0,0:19:30.96,0:19:33.69,Default,,0,0,0,,ああ 当然だ\N３人で戻ってくる
+Dialogue: 0,0:19:30.96,0:19:32.12,Default,,0,0,0,,ああ 当然だ
+Dialogue: 0,0:19:32.57,0:19:33.69,Default,,0,0,0,,３人で戻ってくる
 Dialogue: 0,0:21:11.68,0:21:12.58,Default,,0,0,0,,信じてた
 Dialogue: 0,0:21:15.51,0:21:17.47,Default,,0,0,0,,来てくれるって 信じてた
 Dialogue: 0,0:21:46.73,0:21:47.35,Default,,0,0,0,,今度は
