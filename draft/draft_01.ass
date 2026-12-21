@@ -15,9 +15,8 @@ Video File: ../video/video_01.mp4
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.500000
-Scroll Position: 126
-Active Line: 130
-Video Position: 31611
+Active Line: 2
+Video Position: 6197
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -27,7 +26,7 @@ Style: Default,Rounded M+ 1p,57,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 0,0:04:13.52,0:04:14.48,Default,,0,0,0,,おはよう お父さん
 Dialogue: 0,0:04:16.75,0:04:17.84,Default,,0,0,0,,よく眠れたか？
-Dialogue: 0,0:04:18.44,0:04:22.23,Default,,0,0,0,,あまり 荷解きの途中で\Nいつの間にか寝ちゃって
+Dialogue: 0,0:04:18.44,0:04:22.23,Default,,0,0,0,,あまり 荷解きの途中で\Nいつのまにか寝ちゃって
 Dialogue: 0,0:04:23.46,0:04:25.53,Default,,0,0,0,,長旅だったからな 無理もない
 Dialogue: 0,0:04:26.06,0:04:28.16,Default,,0,0,0,,朝ごはんまだでしょ？\Nいま作るから
 Dialogue: 0,0:04:30.92,0:04:33.04,Default,,0,0,0,,昨日 ちゃんと\N買っておけばよかった…
