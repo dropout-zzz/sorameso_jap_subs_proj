@@ -1,0 +1,3 @@
+-- writing down texts appeared in show --
+
+write down only texts that's meaningful, and are related to theme of the show or is important to understand what's happening
