@@ -58,7 +58,7 @@ kids uses childish word forms. make personality of each character consistent
 
 transcribe things you have seen before in native contents, use your experience to determine if it looks right. dont invent anything yourself
 
-dont overuse punctuation, currently allow exclamation and question mark
+dont overuse punctuation, ~~currently allow exclamation and question mark~~ (TRY TO KEEP USAGE MINIMAL)
 
 limit use of sound effect or casual text representation unless you're good at utilizing them
 
