@@ -1,0 +1,200 @@
+{
+  "lines": [
+    {
+      "end_time": "00:00:00,000",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "text": "天体のメソッド"
+          },
+          "type": 0,
+          "unfinished": true
+        }
+      ],
+      "lineno": 1,
+      "orig_line": "天体のメソッド",
+      "start_time": "00:00:00,000"
+    },
+    {
+      "end_time": "00:00:00,000",
+      "fragments": [],
+      "lineno": 2,
+      "orig_line": "",
+      "start_time": "00:00:00,000"
+    },
+    {
+      "end_time": "00:00:00,000",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "text": "イントロダクション"
+          },
+          "type": 0,
+          "unfinished": true
+        }
+      ],
+      "lineno": 3,
+      "orig_line": "イントロダクション",
+      "start_time": "00:00:00,000"
+    },
+    {
+      "end_time": "00:00:00,000",
+      "fragments": [],
+      "lineno": 4,
+      "orig_line": "",
+      "start_time": "00:00:00,000"
+    },
+    {
+      "end_time": "00:00:00,000",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "text": "「この町の空には、いつも円盤が共にあった――」"
+          },
+          "type": 0,
+          "unfinished": true
+        }
+      ],
+      "lineno": 5,
+      "orig_line": "「この町の空には、いつも円盤が共にあった――」",
+      "start_time": "00:00:00,000"
+    },
+    {
+      "end_time": "00:00:00,000",
+      "fragments": [],
+      "lineno": 6,
+      "orig_line": "",
+      "start_time": "00:00:00,000"
+    },
+    {
+      "end_time": "00:00:00,000",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "text": "「願いをかなえるために、ここにいる――」"
+          },
+          "type": 0,
+          "unfinished": true
+        }
+      ],
+      "lineno": 7,
+      "orig_line": "「願いをかなえるために、ここにいる――」",
+      "start_time": "00:00:00,000"
+    },
+    {
+      "end_time": "00:00:00,000",
+      "fragments": [],
+      "lineno": 8,
+      "orig_line": "",
+      "start_time": "00:00:00,000"
+    },
+    {
+      "end_time": "00:00:00,000",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "text": "霧弥湖上空に現れた謎の円盤。"
+          },
+          "type": 0,
+          "unfinished": true
+        }
+      ],
+      "lineno": 9,
+      "orig_line": "霧弥湖上空に現れた謎の円盤。",
+      "start_time": "00:00:00,000"
+    },
+    {
+      "end_time": "00:00:00,000",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "text": "出現当時は世界中を大混乱に陥れたが、そこに留まるだけの円盤への恐怖心は消え、次第に観光地となり、徐々に人々の興味も薄れて行った・・・"
+          },
+          "type": 0,
+          "unfinished": true
+        }
+      ],
+      "lineno": 10,
+      "orig_line": "出現当時は世界中を大混乱に陥れたが、そこに留まるだけの円盤への恐怖心は消え、次第に観光地となり、徐々に人々の興味も薄れて行った・・・",
+      "start_time": "00:00:00,000"
+    },
+    {
+      "end_time": "00:00:00,000",
+      "fragments": [],
+      "lineno": 11,
+      "orig_line": "",
+      "start_time": "00:00:00,000"
+    },
+    {
+      "end_time": "00:00:00,000",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "text": "二人の少女が出会うとき、それは止まっていた時間が動き出す兆し。"
+          },
+          "type": 0,
+          "unfinished": true
+        }
+      ],
+      "lineno": 12,
+      "orig_line": "二人の少女が出会うとき、それは止まっていた時間が動き出す兆し。",
+      "start_time": "00:00:00,000"
+    },
+    {
+      "end_time": "00:00:00,000",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "text": "想いが人を変えて行き新しい物語を刻む。"
+          },
+          "type": 0,
+          "unfinished": true
+        }
+      ],
+      "lineno": 13,
+      "orig_line": "想いが人を変えて行き新しい物語を刻む。",
+      "start_time": "00:00:00,000"
+    },
+    {
+      "end_time": "00:00:00,000",
+      "fragments": [],
+      "lineno": 14,
+      "orig_line": "",
+      "start_time": "00:00:00,000"
+    },
+    {
+      "end_time": "00:00:00,000",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "text": "中学校生活最後の年。それは一生忘れられない時間。"
+          },
+          "type": 0,
+          "unfinished": true
+        }
+      ],
+      "lineno": 15,
+      "orig_line": "中学校生活最後の年。それは一生忘れられない時間。",
+      "start_time": "00:00:00,000"
+    }
+  ],
+  "version": 0
+}
