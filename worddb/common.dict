@@ -1,2 +1,9 @@
 {"base": "天体のメソッド", "fragments": [{"inner": {"base": "天体", "reading": "そら"}, "type": 1}, {"inner": {"text": "の"}, "type": 0}, {"inner": {"base": "メソッド", "romanized": "method"}, "type": 2}]}
 {"base": "霧弥湖", "fragments": [{"inner": {"base": "霧", "reading": "きり"}, "type": 1}, {"inner": {"base": "弥", "reading": "や"}, "type": 1}, {"inner": {"base": "湖", "reading": "こ"}, "type": 1}]}
+{"base": "古宮乃々香", "fragments": [{"inner": {"base": "古", "reading": "こ"}, "type": 1}, {"inner": {"base": "宮", "reading": "みや"}, "type": 1}, {"inner": {"base": "乃", "reading": "の"}, "type": 1}, {"inner": {"base": "々", "reading": "の"}, "type": 1}, {"inner": {"base": "香", "reading": "か"}, "type": 1}]}
+{"base": "水坂柚季", "fragments": [{"inner": {"base": "水", "reading": "みず"}, "type": 1}, {"inner": {"base": "坂", "reading": "さか"}, "type": 1}, {"inner": {"base": "柚", "reading": "ゆず"}, "type": 1}, {"inner": {"base": "季", "reading": "き"}, "type": 1}]}
+{"base": "椎原こはる", "fragments": [{"inner": {"base": "椎", "reading": "しい"}, "type": 1}, {"inner": {"base": "原", "reading": "はら"}, "type": 1}, {"inner": {"text": "こはる"}, "type": 0}]}
+{"base": "戸川汐音", "fragments": [{"inner": {"base": "戸", "reading": "と"}, "type": 1}, {"inner": {"base": "川", "reading": "がわ"}, "type": 1}, {"inner": {"base": "汐", "reading": "しお"}, "type": 1}, {"inner": {"base": "音", "reading": "ね"}, "type": 1}]}
+{"base": "水坂湊太", "fragments": [{"inner": {"base": "水", "reading": "みず"}, "type": 1}, {"inner": {"base": "坂", "reading": "さか"}, "type": 1}, {"inner": {"base": "湊", "reading": "そう"}, "type": 1}, {"inner": {"base": "太", "reading": "た"}, "type": 1}]}
+{"base": "柚季", "fragments": [{"inner": {"base": "柚", "reading": "ゆず"}, "type": 1}, {"inner": {"base": "季", "reading": "き"}, "type": 1}]}
+{"base": "湊太", "fragments": [{"inner": {"base": "湊", "reading": "そう"}, "type": 1}, {"inner": {"base": "太", "reading": "た"}, "type": 1}]}
