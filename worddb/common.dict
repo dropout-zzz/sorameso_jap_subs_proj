@@ -1,1 +1,2 @@
 {"base": "天体のメソッド", "fragments": [{"inner": {"base": "天体", "reading": "そら"}, "type": 1}, {"inner": {"text": "の"}, "type": 0}, {"inner": {"base": "メソッド", "romanized": "method"}, "type": 2}]}
+{"base": "霧弥湖", "fragments": [{"inner": {"base": "霧", "reading": "きり"}, "type": 1}, {"inner": {"base": "弥", "reading": "や"}, "type": 1}, {"inner": {"base": "湖", "reading": "こ"}, "type": 1}]}
