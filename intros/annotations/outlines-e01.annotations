@@ -7,10 +7,11 @@
           "checked": false,
           "ignore": false,
           "inner": {
-            "text": "ストーリー"
+            "base": "ストーリー",
+            "romanized": "story"
           },
-          "type": 0,
-          "unfinished": true
+          "type": 2,
+          "unfinished": false
         }
       ],
       "lineno": 1,
@@ -31,10 +32,88 @@
           "checked": false,
           "ignore": false,
           "inner": {
-            "text": "第1話 円盤の街"
+            "fragments": [
+              {
+                "base": "第",
+                "reading": "だい"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "1"
           },
           "type": 0,
-          "unfinished": true
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "話",
+                "reading": "わ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": " "
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "円",
+                "reading": "えん"
+              },
+              {
+                "base": "盤",
+                "reading": "ばん"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "の"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "街",
+                "reading": "まち"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
         }
       ],
       "lineno": 3,
@@ -55,10 +134,1628 @@
           "checked": false,
           "ignore": false,
           "inner": {
-            "text": "田舎町、霧弥湖町。父親と二人暮らしの古宮乃々香は、父の仕事の関係から、七年振りにこの町に帰ってきた。だが、霧弥湖町は昔住んでいた頃とは大きく変わっていた。湖の上に浮かぶ巨大な円盤。乃々香が町を離れたあとに町の上空に飛来したというそれは、ただそこに浮いているだけで害はなく、七年経った今では町のシンボルとなっていた。ただし、その全容はいまだ謎に包まれたまま……。翌日、引っ越しの片付けを押し付けられた乃々香は、いつのまにか家に上がり込んでいた不思議な少女、ノエルと出会う。彼女は乃々香のことを知っているようだが、乃々香自身はよく思い出せない。ただ、なぜか胸を締め付けられる想いが湧き上がってくるのだった。"
+            "fragments": [
+              {
+                "base": "田舎",
+                "reading": "いなか"
+              },
+              {
+                "base": "町",
+                "reading": "まち"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "、"
           },
           "type": 0,
-          "unfinished": true
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "霧",
+                "reading": "きり"
+              },
+              {
+                "base": "弥",
+                "reading": "や"
+              },
+              {
+                "base": "湖",
+                "reading": "こ"
+              },
+              {
+                "base": "町",
+                "reading": "ちょう"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "。"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "父",
+                "reading": "ちち"
+              },
+              {
+                "base": "親",
+                "reading": "おや"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "と"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "二人",
+                "reading": "ふたり"
+              },
+              {
+                "base": "暮",
+                "reading": "ぐ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "らしの"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "古",
+                "reading": "こ"
+              },
+              {
+                "base": "宮",
+                "reading": "みや"
+              },
+              {
+                "base": "乃",
+                "reading": "の"
+              },
+              {
+                "base": "々",
+                "reading": "の"
+              },
+              {
+                "base": "香",
+                "reading": "か"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "は、"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "父",
+                "reading": "ちち"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "の"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "仕",
+                "reading": "し"
+              },
+              {
+                "base": "事",
+                "reading": "ごと"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "の"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "関",
+                "reading": "かん"
+              },
+              {
+                "base": "係",
+                "reading": "けい"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "から、"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "七",
+                "reading": "しち"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "年",
+                "reading": "ねん"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "振",
+                "reading": "ぶ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "りにこの"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "町",
+                "reading": "まち"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "に"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "帰",
+                "reading": "かえ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "ってきた。だが、"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "霧",
+                "reading": "きり"
+              },
+              {
+                "base": "弥",
+                "reading": "や"
+              },
+              {
+                "base": "湖",
+                "reading": "こ"
+              },
+              {
+                "base": "町",
+                "reading": "ちょう"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "は"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "昔",
+                "reading": "むかし"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "住",
+                "reading": "す"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "んでいた"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "頃",
+                "reading": "ころ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "とは"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "大",
+                "reading": "おお"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "きく"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "変",
+                "reading": "か"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "わっていた。"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "湖",
+                "reading": "みずうみ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "の"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "上",
+                "reading": "うえ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "に"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "浮",
+                "reading": "う"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "かぶ"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "巨",
+                "reading": "きょ"
+              },
+              {
+                "base": "大",
+                "reading": "だい"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "な"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "円",
+                "reading": "えん"
+              },
+              {
+                "base": "盤",
+                "reading": "ばん"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "。"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "乃",
+                "reading": "の"
+              },
+              {
+                "base": "々",
+                "reading": "の"
+              },
+              {
+                "base": "香",
+                "reading": "か"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "が"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "町",
+                "reading": "まち"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "を"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "離",
+                "reading": "はな"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "れたあとに"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "町",
+                "reading": "まち"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "の"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "上",
+                "reading": "じょう"
+              },
+              {
+                "base": "空",
+                "reading": "くう"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "に"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "飛",
+                "reading": "ひ"
+              },
+              {
+                "base": "来",
+                "reading": "らい"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "したというそれは、ただそこに"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "浮",
+                "reading": "う"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "いているだけで"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "害",
+                "reading": "がい"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "はなく、"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "七",
+                "reading": "しち"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "年",
+                "reading": "ねん"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "経",
+                "reading": "た"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "った"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "今",
+                "reading": "いま"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "では"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "町",
+                "reading": "まち"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "の"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "base": "シンボル",
+            "romanized": "symbol"
+          },
+          "type": 2,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "となっていた。ただし、その"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "全",
+                "reading": "ぜん"
+              },
+              {
+                "base": "容",
+                "reading": "よう"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "はいまだ"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "謎",
+                "reading": "なぞ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "に"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "包",
+                "reading": "つつ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "まれたまま……。"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "翌",
+                "reading": "よく"
+              },
+              {
+                "base": "日",
+                "reading": "じつ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "、"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "引",
+                "reading": "ひ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "っ"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "越",
+                "reading": "こ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "しの"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "片",
+                "reading": "かた"
+              },
+              {
+                "base": "付",
+                "reading": "づ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "けを"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "押",
+                "reading": "お"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "し"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "付",
+                "reading": "つ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "けられた"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "乃",
+                "reading": "の"
+              },
+              {
+                "base": "々",
+                "reading": "の"
+              },
+              {
+                "base": "香",
+                "reading": "か"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "は、いつのまにか"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "家",
+                "reading": "いえ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "に"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "上",
+                "reading": "あ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "がり"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "込",
+                "reading": "こ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "んでいた"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "不",
+                "reading": "ふ"
+              },
+              {
+                "base": "思",
+                "reading": "し"
+              },
+              {
+                "base": "議",
+                "reading": "ぎ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "な"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "少",
+                "reading": "しょう"
+              },
+              {
+                "base": "女",
+                "reading": "じょ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "、ノエルと"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "出",
+                "reading": "で"
+              },
+              {
+                "base": "会",
+                "reading": "あ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "う。"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "彼",
+                "reading": "かの"
+              },
+              {
+                "base": "女",
+                "reading": "じょ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "は"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "乃",
+                "reading": "の"
+              },
+              {
+                "base": "々",
+                "reading": "の"
+              },
+              {
+                "base": "香",
+                "reading": "か"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "のことを"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "知",
+                "reading": "し"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "っているようだが、"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "乃",
+                "reading": "の"
+              },
+              {
+                "base": "々",
+                "reading": "の"
+              },
+              {
+                "base": "香",
+                "reading": "か"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "自",
+                "reading": "じ"
+              },
+              {
+                "base": "身",
+                "reading": "しん"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "はよく"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "思",
+                "reading": "おも"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "い"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "出",
+                "reading": "だ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "せない。ただ、なぜか"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "胸",
+                "reading": "むね"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "を"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "締",
+                "reading": "し"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "め"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "付",
+                "reading": "つ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "けられる"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "想",
+                "reading": "おも"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "いが"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "湧",
+                "reading": "わ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "き"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "上",
+                "reading": "あ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "がってくるのだった。"
+          },
+          "type": 0,
+          "unfinished": false
         }
       ],
       "lineno": 5,

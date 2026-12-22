@@ -7,3 +7,5 @@
 {"base": "水坂湊太", "fragments": [{"inner": {"base": "水", "reading": "みず"}, "type": 1}, {"inner": {"base": "坂", "reading": "さか"}, "type": 1}, {"inner": {"base": "湊", "reading": "そう"}, "type": 1}, {"inner": {"base": "太", "reading": "た"}, "type": 1}]}
 {"base": "柚季", "fragments": [{"inner": {"base": "柚", "reading": "ゆず"}, "type": 1}, {"inner": {"base": "季", "reading": "き"}, "type": 1}]}
 {"base": "湊太", "fragments": [{"inner": {"base": "湊", "reading": "そう"}, "type": 1}, {"inner": {"base": "太", "reading": "た"}, "type": 1}]}
+{"base": "霧弥湖町", "fragments": [{"inner": {"base": "霧", "reading": "きり"}, "type": 1}, {"inner": {"base": "弥", "reading": "や"}, "type": 1}, {"inner": {"base": "湖", "reading": "こ"}, "type": 1}, {"inner": {"base": "町", "reading": "ちょう"}, "type": 1}]}
+{"base": "乃々香", "fragments": [{"inner": {"base": "乃", "reading": "の"}, "type": 1}, {"inner": {"base": "々", "reading": "の"}, "type": 1}, {"inner": {"base": "香", "reading": "か"}, "type": 1}]}
