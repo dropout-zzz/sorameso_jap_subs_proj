@@ -7,10 +7,19 @@
           "checked": false,
           "ignore": false,
           "inner": {
-            "text": "修一"
+            "fragments": [
+              {
+                "base": "修",
+                "reading": "しゅう"
+              },
+              {
+                "base": "一",
+                "reading": "いち"
+              }
+            ]
           },
-          "type": 0,
-          "unfinished": true
+          "type": 1,
+          "unfinished": false
         }
       ],
       "lineno": 1,
@@ -24,10 +33,43 @@
           "checked": false,
           "ignore": false,
           "inner": {
-            "text": "支笏霧弥国立公園"
+            "fragments": [
+              {
+                "base": "支",
+                "reading": "し"
+              },
+              {
+                "base": "笏",
+                "reading": "こつ"
+              },
+              {
+                "base": "霧",
+                "reading": "きり"
+              },
+              {
+                "base": "弥",
+                "reading": "や"
+              },
+              {
+                "base": "国",
+                "reading": "こく"
+              },
+              {
+                "base": "立",
+                "reading": "りつ"
+              },
+              {
+                "base": "公",
+                "reading": "こう"
+              },
+              {
+                "base": "園",
+                "reading": "えん"
+              }
+            ]
           },
-          "type": 0,
-          "unfinished": true
+          "type": 1,
+          "unfinished": false
         }
       ],
       "lineno": 2,
@@ -41,10 +83,82 @@
           "checked": false,
           "ignore": false,
           "inner": {
-            "text": "円盤の町 霧弥湖へようこそ"
+            "fragments": [
+              {
+                "base": "円",
+                "reading": "えん"
+              },
+              {
+                "base": "盤",
+                "reading": "ばん"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "の"
           },
           "type": 0,
-          "unfinished": true
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "町",
+                "reading": "まち"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": " "
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "霧",
+                "reading": "きり"
+              },
+              {
+                "base": "弥",
+                "reading": "や"
+              },
+              {
+                "base": "湖",
+                "reading": "こ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "へようこそ"
+          },
+          "type": 0,
+          "unfinished": false
         }
       ],
       "lineno": 3,
@@ -58,10 +172,34 @@
           "checked": false,
           "ignore": false,
           "inner": {
-            "text": "天体のメソッド"
+            "fragments": [
+              {
+                "base": "天体",
+                "reading": "そら"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "の"
           },
           "type": 0,
-          "unfinished": true
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "base": "メソッド",
+            "romanized": "method"
+          },
+          "type": 2,
+          "unfinished": false
         }
       ],
       "lineno": 4,
@@ -75,10 +213,60 @@
           "checked": false,
           "ignore": false,
           "inner": {
-            "text": "オープニング主題歌『Stargazer』"
+            "base": "オープニング",
+            "romanized": "opening"
+          },
+          "type": 2,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "主",
+                "reading": "しゅ"
+              },
+              {
+                "base": "題",
+                "reading": "だい"
+              },
+              {
+                "base": "歌",
+                "reading": "か"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "『"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "text": "Stargazer"
           },
           "type": 0,
           "unfinished": true
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "』"
+          },
+          "type": 0,
+          "unfinished": false
         }
       ],
       "lineno": 5,
@@ -92,10 +280,80 @@
           "checked": false,
           "ignore": false,
           "inner": {
-            "text": "製作 霧弥湖町観光協会"
+            "fragments": [
+              {
+                "base": "製",
+                "reading": "せい"
+              },
+              {
+                "base": "作",
+                "reading": "さく"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": " "
           },
           "type": 0,
-          "unfinished": true
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "霧",
+                "reading": "きり"
+              },
+              {
+                "base": "弥",
+                "reading": "や"
+              },
+              {
+                "base": "湖",
+                "reading": "こ"
+              },
+              {
+                "base": "町",
+                "reading": "ちょう"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "観",
+                "reading": "かん"
+              },
+              {
+                "base": "光",
+                "reading": "こう"
+              },
+              {
+                "base": "協",
+                "reading": "きょう"
+              },
+              {
+                "base": "会",
+                "reading": "かい"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
         }
       ],
       "lineno": 6,
@@ -107,12 +365,62 @@
       "fragments": [
         {
           "checked": false,
-          "ignore": false,
+          "ignore": true,
           "inner": {
-            "text": "「円盤の街」"
+            "text": "「"
           },
           "type": 0,
-          "unfinished": true
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "円",
+                "reading": "えん"
+              },
+              {
+                "base": "盤",
+                "reading": "ばん"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "の"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "街",
+                "reading": "まち"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "」"
+          },
+          "type": 0,
+          "unfinished": false
         }
       ],
       "lineno": 7,
@@ -124,12 +432,30 @@
       "fragments": [
         {
           "checked": false,
-          "ignore": false,
+          "ignore": true,
           "inner": {
-            "text": "しいはら本舗"
+            "text": "しいはら"
           },
           "type": 0,
-          "unfinished": true
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "本",
+                "reading": "ほん"
+              },
+              {
+                "base": "舗",
+                "reading": "ぽ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
         }
       ],
       "lineno": 8,
@@ -143,10 +469,37 @@
           "checked": false,
           "ignore": false,
           "inner": {
-            "text": "円盤御殿"
+            "fragments": [
+              {
+                "base": "円",
+                "reading": "えん"
+              },
+              {
+                "base": "盤",
+                "reading": "ばん"
+              }
+            ]
           },
-          "type": 0,
-          "unfinished": true
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "御",
+                "reading": "ご"
+              },
+              {
+                "base": "殿",
+                "reading": "てん"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
         }
       ],
       "lineno": 9,
@@ -160,10 +513,28 @@
           "checked": false,
           "ignore": false,
           "inner": {
-            "text": "円盤まんじゅう"
+            "fragments": [
+              {
+                "base": "円",
+                "reading": "えん"
+              },
+              {
+                "base": "盤",
+                "reading": "ばん"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "まんじゅう"
           },
           "type": 0,
-          "unfinished": true
+          "unfinished": false
         }
       ],
       "lineno": 10,
@@ -177,10 +548,41 @@
           "checked": false,
           "ignore": false,
           "inner": {
-            "text": "霧弥湖名物"
+            "fragments": [
+              {
+                "base": "霧",
+                "reading": "きり"
+              },
+              {
+                "base": "弥",
+                "reading": "や"
+              },
+              {
+                "base": "湖",
+                "reading": "こ"
+              }
+            ]
           },
-          "type": 0,
-          "unfinished": true
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "名",
+                "reading": "めい"
+              },
+              {
+                "base": "物",
+                "reading": "ぶつ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
         }
       ],
       "lineno": 11,
@@ -194,10 +596,27 @@
           "checked": false,
           "ignore": false,
           "inner": {
-            "text": "霧弥湖畔"
+            "fragments": [
+              {
+                "base": "霧",
+                "reading": "きり"
+              },
+              {
+                "base": "弥",
+                "reading": "や"
+              },
+              {
+                "base": "湖",
+                "reading": "こ"
+              },
+              {
+                "base": "畔",
+                "reading": "はん"
+              }
+            ]
           },
-          "type": 0,
-          "unfinished": true
+          "type": 1,
+          "unfinished": false
         }
       ],
       "lineno": 12,
@@ -211,10 +630,46 @@
           "checked": false,
           "ignore": false,
           "inner": {
-            "text": "古宮 修一"
+            "fragments": [
+              {
+                "base": "古",
+                "reading": "こ"
+              },
+              {
+                "base": "宮",
+                "reading": "みや"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": " "
           },
           "type": 0,
-          "unfinished": true
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "修",
+                "reading": "しゅう"
+              },
+              {
+                "base": "一",
+                "reading": "いち"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
         }
       ],
       "lineno": 13,
@@ -228,10 +683,46 @@
           "checked": false,
           "ignore": false,
           "inner": {
-            "text": "古宮 花織"
+            "fragments": [
+              {
+                "base": "古",
+                "reading": "こ"
+              },
+              {
+                "base": "宮",
+                "reading": "みや"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": " "
           },
           "type": 0,
-          "unfinished": true
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "花",
+                "reading": "か"
+              },
+              {
+                "base": "織",
+                "reading": "おり"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
         }
       ],
       "lineno": 14,
@@ -245,10 +736,50 @@
           "checked": false,
           "ignore": false,
           "inner": {
-            "text": "古宮 乃々香"
+            "fragments": [
+              {
+                "base": "古",
+                "reading": "こ"
+              },
+              {
+                "base": "宮",
+                "reading": "みや"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": " "
           },
           "type": 0,
-          "unfinished": true
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "乃",
+                "reading": "の"
+              },
+              {
+                "base": "々",
+                "reading": "の"
+              },
+              {
+                "base": "香",
+                "reading": "か"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
         }
       ],
       "lineno": 15,
@@ -262,10 +793,212 @@
           "checked": false,
           "ignore": false,
           "inner": {
-            "text": "霧弥湖温泉 ゆき\n霧弥湖町ターミナル経由（所要時間 30分）\n運賃 ４００円"
+            "fragments": [
+              {
+                "base": "霧",
+                "reading": "きり"
+              },
+              {
+                "base": "弥",
+                "reading": "や"
+              },
+              {
+                "base": "湖",
+                "reading": "こ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "温",
+                "reading": "おん"
+              },
+              {
+                "base": "泉",
+                "reading": "せん"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": " ゆき\n"
           },
           "type": 0,
-          "unfinished": true
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "霧",
+                "reading": "きり"
+              },
+              {
+                "base": "弥",
+                "reading": "や"
+              },
+              {
+                "base": "湖",
+                "reading": "こ"
+              },
+              {
+                "base": "町",
+                "reading": "ちょう"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "base": "ターミナル",
+            "romanized": "terminal"
+          },
+          "type": 2,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "経",
+                "reading": "けい"
+              },
+              {
+                "base": "由",
+                "reading": "ゆう"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "（"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "所",
+                "reading": "しょ"
+              },
+              {
+                "base": "要",
+                "reading": "よう"
+              },
+              {
+                "base": "時",
+                "reading": "じ"
+              },
+              {
+                "base": "間",
+                "reading": "かん"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": " 30"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "分",
+                "reading": "ぷん"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "）\n"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "運",
+                "reading": "うん"
+              },
+              {
+                "base": "賃",
+                "reading": "ちん"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": " ４００"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "円",
+                "reading": "えん"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
         }
       ],
       "lineno": 16,
@@ -279,10 +1012,19 @@
           "checked": false,
           "ignore": false,
           "inner": {
-            "text": "台所"
+            "fragments": [
+              {
+                "base": "台",
+                "reading": "だい"
+              },
+              {
+                "base": "所",
+                "reading": "どころ"
+              }
+            ]
           },
-          "type": 0,
-          "unfinished": true
+          "type": 1,
+          "unfinished": false
         }
       ],
       "lineno": 17,
@@ -296,10 +1038,28 @@
           "checked": false,
           "ignore": false,
           "inner": {
-            "text": "引越のヘラジカ"
+            "fragments": [
+              {
+                "base": "引",
+                "reading": "ひっ"
+              },
+              {
+                "base": "越",
+                "reading": "こし"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "のヘラジカ"
           },
           "type": 0,
-          "unfinished": true
+          "unfinished": false
         }
       ],
       "lineno": 18,
@@ -313,10 +1073,50 @@
           "checked": false,
           "ignore": false,
           "inner": {
-            "text": "天体の不思議"
+            "fragments": [
+              {
+                "base": "天",
+                "reading": "てん"
+              },
+              {
+                "base": "体",
+                "reading": "たい"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "の"
           },
           "type": 0,
-          "unfinished": true
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "不",
+                "reading": "ふ"
+              },
+              {
+                "base": "思",
+                "reading": "し"
+              },
+              {
+                "base": "議",
+                "reading": "ぎ"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
         }
       ],
       "lineno": 19,
@@ -330,10 +1130,23 @@
           "checked": false,
           "ignore": false,
           "inner": {
-            "text": "乃々香"
+            "fragments": [
+              {
+                "base": "乃",
+                "reading": "の"
+              },
+              {
+                "base": "々",
+                "reading": "の"
+              },
+              {
+                "base": "香",
+                "reading": "か"
+              }
+            ]
           },
-          "type": 0,
-          "unfinished": true
+          "type": 1,
+          "unfinished": false
         }
       ],
       "lineno": 20,
@@ -347,10 +1160,47 @@
           "checked": false,
           "ignore": false,
           "inner": {
-            "text": "ボートで中島へ"
+            "base": "ボート",
+            "romanized": "boat"
+          },
+          "type": 2,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "で"
           },
           "type": 0,
-          "unfinished": true
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "中",
+                "reading": "なか"
+              },
+              {
+                "base": "島",
+                "reading": "じま"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "へ"
+          },
+          "type": 0,
+          "unfinished": false
         }
       ],
       "lineno": 21,
@@ -364,10 +1214,61 @@
           "checked": false,
           "ignore": false,
           "inner": {
-            "text": "霧弥湖温泉ガイドマップ"
+            "fragments": [
+              {
+                "base": "霧",
+                "reading": "きり"
+              },
+              {
+                "base": "弥",
+                "reading": "や"
+              },
+              {
+                "base": "湖",
+                "reading": "こ"
+              }
+            ]
           },
-          "type": 0,
-          "unfinished": true
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "温",
+                "reading": "おん"
+              },
+              {
+                "base": "泉",
+                "reading": "せん"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "base": "ガイド",
+            "romanized": "guide"
+          },
+          "type": 2,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "base": "マップ",
+            "romanized": "map"
+          },
+          "type": 2,
+          "unfinished": false
         }
       ],
       "lineno": 22,
@@ -381,10 +1282,23 @@
           "checked": false,
           "ignore": false,
           "inner": {
-            "text": "北海道"
+            "fragments": [
+              {
+                "base": "北",
+                "reading": "ほっ"
+              },
+              {
+                "base": "海",
+                "reading": "かい"
+              },
+              {
+                "base": "道",
+                "reading": "どう"
+              }
+            ]
           },
-          "type": 0,
-          "unfinished": true
+          "type": 1,
+          "unfinished": false
         }
       ],
       "lineno": 23,
@@ -398,10 +1312,27 @@
           "checked": false,
           "ignore": false,
           "inner": {
-            "text": "立入禁止"
+            "fragments": [
+              {
+                "base": "立",
+                "reading": "たち"
+              },
+              {
+                "base": "入",
+                "reading": "いり"
+              },
+              {
+                "base": "禁",
+                "reading": "きん"
+              },
+              {
+                "base": "止",
+                "reading": "し"
+              }
+            ]
           },
-          "type": 0,
-          "unfinished": true
+          "type": 1,
+          "unfinished": false
         }
       ],
       "lineno": 24,
@@ -415,10 +1346,88 @@
           "checked": false,
           "ignore": false,
           "inner": {
-            "text": "エンディング主題歌『星屑のインターリュード』"
+            "base": "エンディング",
+            "romanized": "ending"
+          },
+          "type": 2,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "主",
+                "reading": "しゅ"
+              },
+              {
+                "base": "題",
+                "reading": "だい"
+              },
+              {
+                "base": "歌",
+                "reading": "か"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "『"
           },
           "type": 0,
-          "unfinished": true
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "星",
+                "reading": "ほし"
+              },
+              {
+                "base": "屑",
+                "reading": "くず"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "の"
+          },
+          "type": 0,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "base": "インターリュード",
+            "romanized": "interlude"
+          },
+          "type": 2,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "』"
+          },
+          "type": 0,
+          "unfinished": false
         }
       ],
       "lineno": 25,
@@ -432,10 +1441,31 @@
           "checked": false,
           "ignore": false,
           "inner": {
-            "text": "古宮乃々香"
+            "fragments": [
+              {
+                "base": "古",
+                "reading": "こ"
+              },
+              {
+                "base": "宮",
+                "reading": "みや"
+              },
+              {
+                "base": "乃",
+                "reading": "の"
+              },
+              {
+                "base": "々",
+                "reading": "の"
+              },
+              {
+                "base": "香",
+                "reading": "か"
+              }
+            ]
           },
-          "type": 0,
-          "unfinished": true
+          "type": 1,
+          "unfinished": false
         }
       ],
       "lineno": 26,
@@ -447,12 +1477,39 @@
       "fragments": [
         {
           "checked": false,
-          "ignore": false,
+          "ignore": true,
           "inner": {
-            "text": "「ふたりの約束」"
+            "text": "「ふたりの"
           },
           "type": 0,
-          "unfinished": true
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "fragments": [
+              {
+                "base": "約",
+                "reading": "やく"
+              },
+              {
+                "base": "束",
+                "reading": "そく"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "」"
+          },
+          "type": 0,
+          "unfinished": false
         }
       ],
       "lineno": 27,

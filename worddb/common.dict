@@ -9,3 +9,8 @@
 {"base": "湊太", "fragments": [{"inner": {"base": "湊", "reading": "そう"}, "type": 1}, {"inner": {"base": "太", "reading": "た"}, "type": 1}]}
 {"base": "霧弥湖町", "fragments": [{"inner": {"base": "霧", "reading": "きり"}, "type": 1}, {"inner": {"base": "弥", "reading": "や"}, "type": 1}, {"inner": {"base": "湖", "reading": "こ"}, "type": 1}, {"inner": {"base": "町", "reading": "ちょう"}, "type": 1}]}
 {"base": "乃々香", "fragments": [{"inner": {"base": "乃", "reading": "の"}, "type": 1}, {"inner": {"base": "々", "reading": "の"}, "type": 1}, {"inner": {"base": "香", "reading": "か"}, "type": 1}]}
+{"base": "修一", "fragments": [{"inner": {"base": "修", "reading": "しゅう"}, "type": 1}, {"inner": {"base": "一", "reading": "いち"}, "type": 1}]}
+{"base": "支笏霧弥国立公園", "fragments": [{"inner": {"base": "支", "reading": "し"}, "type": 1}, {"inner": {"base": "笏", "reading": "こつ"}, "type": 1}, {"inner": {"base": "霧", "reading": "きり"}, "type": 1}, {"inner": {"base": "弥", "reading": "や"}, "type": 1}, {"inner": {"base": "国", "reading": "こく"}, "type": 1}, {"inner": {"base": "立", "reading": "りつ"}, "type": 1}, {"inner": {"base": "公", "reading": "こう"}, "type": 1}, {"inner": {"base": "園", "reading": "えん"}, "type": 1}]}
+{"base": "古宮", "fragments": [{"inner": {"base": "古", "reading": "こ"}, "type": 1}, {"inner": {"base": "宮", "reading": "みや"}, "type": 1}]}
+{"base": "霧弥湖畔", "fragments": [{"inner": {"base": "霧", "reading": "きり"}, "type": 1}, {"inner": {"base": "弥", "reading": "や"}, "type": 1}, {"inner": {"base": "湖", "reading": "こ"}, "type": 1}, {"inner": {"base": "畔", "reading": "はん"}, "type": 1}]}
+{"base": "花織", "fragments": [{"inner": {"base": "花", "reading": "か"}, "type": 1}, {"inner": {"base": "織", "reading": "おり"}, "type": 1}]}
