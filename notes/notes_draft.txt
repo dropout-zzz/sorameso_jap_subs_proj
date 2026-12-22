@@ -23,6 +23,7 @@ save opening/ending lyrics into separate files and import them in manifest file 
 remember our sub does not need to be perfect while trying best to be useful
 
 beginners may need to extract kanjis appeared in the show to look up, maybe save those into a separate file in future.
+(export as HTML, then save as PDF in firefox and ship PDF seems better)
 
 always time against the best version available (like BD)
 
