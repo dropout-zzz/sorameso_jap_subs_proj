@@ -7,10 +7,34 @@
           "checked": false,
           "ignore": false,
           "inner": {
-            "text": "天体のメソッド"
+            "fragments": [
+              {
+                "base": "天体",
+                "reading": "そら"
+              }
+            ]
+          },
+          "type": 1,
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": true,
+          "inner": {
+            "text": "の"
           },
           "type": 0,
-          "unfinished": true
+          "unfinished": false
+        },
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "base": "メソッド",
+            "romanized": "method"
+          },
+          "type": 2,
+          "unfinished": false
         }
       ],
       "lineno": 1,
