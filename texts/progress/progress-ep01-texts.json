@@ -1,5 +1,10 @@
 {
   "duration": 1423090,
-  "completed": [],
+  "completed": [
+    [
+      0,
+      1423090
+    ]
+  ],
   "ass_path": "../drafts/texts_e01.ass"
 }

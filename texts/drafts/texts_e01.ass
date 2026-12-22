@@ -14,8 +14,10 @@ Audio File: ../../video/video_01.mp4
 Video File: ../../video/video_01.mp4
 Video AR Mode: 4
 Video AR Value: 1.777778
-Video Zoom Percent: 0.625000
-Video Position: 2418
+Video Zoom Percent: 0.375000
+Scroll Position: 26
+Active Line: 26
+Video Position: 34010
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -23,6 +25,30 @@ Style: Default,Rounded M+ 1p,57,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:01:39.00,0:01:40.87,Default,,0,0,0,,天体のメソッド
+Dialogue: 0,0:00:17.87,0:00:27.80,Default,,0,0,0,,修一
+Dialogue: 0,0:01:16.10,0:01:19.39,Default,,0,0,0,,支笏霧弥国立公園
 Dialogue: 0,0:01:17.14,0:01:19.81,Default,,0,0,0,,円盤の町 霧弥湖へようこそ
+Dialogue: 0,0:01:39.00,0:01:40.87,Default,,0,0,0,,天体のメソッド
+Dialogue: 0,0:02:31.96,0:02:35.39,Default,,0,0,0,,オープニング主題歌『Stargazer』
+Dialogue: 0,0:03:03.00,0:03:07.96,Default,,0,0,0,,製作 霧弥湖町観光協会
+Dialogue: 0,0:03:08.17,0:03:12.96,Default,,0,0,0,,「円盤の街」
+Dialogue: 0,0:05:10.62,0:05:14.13,Default,,0,0,0,,しいはら本舗
+Dialogue: 0,0:05:10.62,0:05:14.13,Default,,0,0,0,,円盤御殿
+Dialogue: 0,0:06:07.51,0:06:08.76,Default,,0,0,0,,円盤まんじゅう
+Dialogue: 0,0:06:07.51,0:06:08.76,Default,,0,0,0,,霧弥湖名物
+Dialogue: 0,0:06:16.65,0:06:17.61,Default,,0,0,0,,霧弥湖畔
+Dialogue: 0,0:06:41.76,0:06:42.38,Default,,0,0,0,,古宮 修一
+Dialogue: 0,0:06:41.76,0:06:42.38,Default,,0,0,0,,古宮 花織
+Dialogue: 0,0:06:41.76,0:06:42.38,Default,,0,0,0,,古宮 乃々香
+Dialogue: 0,0:09:05.32,0:09:09.45,Default,,0,0,0,,霧弥湖温泉 ゆき\N霧弥湖町ターミナル経由（所要時間 30分）\N運賃 ４００円
+Dialogue: 0,0:10:48.46,0:10:49.96,Default,,0,0,0,,台所
+Dialogue: 0,0:11:57.07,0:12:02.45,Default,,0,0,0,,引越のヘラジカ
+Dialogue: 0,0:15:20.69,0:15:21.69,Default,,0,0,0,,天体の不思議
+Dialogue: 0,0:15:21.69,0:15:22.69,Default,,0,0,0,,乃々香
+Dialogue: 0,0:16:31.68,0:16:37.14,Default,,0,0,0,,ボートで中島へ
+Dialogue: 0,0:16:56.91,0:17:00.42,Default,,0,0,0,,霧弥湖温泉ガイドマップ
+Dialogue: 0,0:17:17.72,0:17:24.06,Default,,0,0,0,,北海道
 Dialogue: 0,0:20:42.68,0:20:45.14,Default,,0,0,0,,立入禁止
+Dialogue: 0,0:22:54.23,0:22:58.23,Default,,0,0,0,,エンディング主題歌『星屑のインターリュード』
+Dialogue: 0,0:23:31.97,0:23:33.18,Default,,0,0,0,,古宮乃々香
+Dialogue: 0,0:23:38.48,0:23:41.98,Default,,0,0,0,,「ふたりの約束」

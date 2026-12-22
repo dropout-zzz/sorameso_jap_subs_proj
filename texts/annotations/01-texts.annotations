@@ -1,0 +1,464 @@
+{
+  "lines": [
+    {
+      "end_time": "00:00:27,800",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "text": "修一"
+          },
+          "type": 0,
+          "unfinished": true
+        }
+      ],
+      "lineno": 1,
+      "orig_line": "修一",
+      "start_time": "00:00:17,870"
+    },
+    {
+      "end_time": "00:01:19,390",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "text": "支笏霧弥国立公園"
+          },
+          "type": 0,
+          "unfinished": true
+        }
+      ],
+      "lineno": 2,
+      "orig_line": "支笏霧弥国立公園",
+      "start_time": "00:01:16,100"
+    },
+    {
+      "end_time": "00:01:19,810",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "text": "円盤の町 霧弥湖へようこそ"
+          },
+          "type": 0,
+          "unfinished": true
+        }
+      ],
+      "lineno": 3,
+      "orig_line": "円盤の町 霧弥湖へようこそ",
+      "start_time": "00:01:17,140"
+    },
+    {
+      "end_time": "00:01:40,870",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "text": "天体のメソッド"
+          },
+          "type": 0,
+          "unfinished": true
+        }
+      ],
+      "lineno": 4,
+      "orig_line": "天体のメソッド",
+      "start_time": "00:01:39,000"
+    },
+    {
+      "end_time": "00:02:35,390",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "text": "オープニング主題歌『Stargazer』"
+          },
+          "type": 0,
+          "unfinished": true
+        }
+      ],
+      "lineno": 5,
+      "orig_line": "オープニング主題歌『Stargazer』",
+      "start_time": "00:02:31,960"
+    },
+    {
+      "end_time": "00:03:07,960",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "text": "製作 霧弥湖町観光協会"
+          },
+          "type": 0,
+          "unfinished": true
+        }
+      ],
+      "lineno": 6,
+      "orig_line": "製作 霧弥湖町観光協会",
+      "start_time": "00:03:03,000"
+    },
+    {
+      "end_time": "00:03:12,960",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "text": "「円盤の街」"
+          },
+          "type": 0,
+          "unfinished": true
+        }
+      ],
+      "lineno": 7,
+      "orig_line": "「円盤の街」",
+      "start_time": "00:03:08,170"
+    },
+    {
+      "end_time": "00:05:14,130",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "text": "しいはら本舗"
+          },
+          "type": 0,
+          "unfinished": true
+        }
+      ],
+      "lineno": 8,
+      "orig_line": "しいはら本舗",
+      "start_time": "00:05:10,620"
+    },
+    {
+      "end_time": "00:05:14,130",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "text": "円盤御殿"
+          },
+          "type": 0,
+          "unfinished": true
+        }
+      ],
+      "lineno": 9,
+      "orig_line": "円盤御殿",
+      "start_time": "00:05:10,620"
+    },
+    {
+      "end_time": "00:06:08,760",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "text": "円盤まんじゅう"
+          },
+          "type": 0,
+          "unfinished": true
+        }
+      ],
+      "lineno": 10,
+      "orig_line": "円盤まんじゅう",
+      "start_time": "00:06:07,510"
+    },
+    {
+      "end_time": "00:06:08,760",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "text": "霧弥湖名物"
+          },
+          "type": 0,
+          "unfinished": true
+        }
+      ],
+      "lineno": 11,
+      "orig_line": "霧弥湖名物",
+      "start_time": "00:06:07,510"
+    },
+    {
+      "end_time": "00:06:17,610",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "text": "霧弥湖畔"
+          },
+          "type": 0,
+          "unfinished": true
+        }
+      ],
+      "lineno": 12,
+      "orig_line": "霧弥湖畔",
+      "start_time": "00:06:16,650"
+    },
+    {
+      "end_time": "00:06:42,380",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "text": "古宮 修一"
+          },
+          "type": 0,
+          "unfinished": true
+        }
+      ],
+      "lineno": 13,
+      "orig_line": "古宮 修一",
+      "start_time": "00:06:41,760"
+    },
+    {
+      "end_time": "00:06:42,380",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "text": "古宮 花織"
+          },
+          "type": 0,
+          "unfinished": true
+        }
+      ],
+      "lineno": 14,
+      "orig_line": "古宮 花織",
+      "start_time": "00:06:41,760"
+    },
+    {
+      "end_time": "00:06:42,380",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "text": "古宮 乃々香"
+          },
+          "type": 0,
+          "unfinished": true
+        }
+      ],
+      "lineno": 15,
+      "orig_line": "古宮 乃々香",
+      "start_time": "00:06:41,760"
+    },
+    {
+      "end_time": "00:09:09,450",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "text": "霧弥湖温泉 ゆき\n霧弥湖町ターミナル経由（所要時間 30分）\n運賃 ４００円"
+          },
+          "type": 0,
+          "unfinished": true
+        }
+      ],
+      "lineno": 16,
+      "orig_line": "霧弥湖温泉 ゆき\n霧弥湖町ターミナル経由（所要時間 30分）\n運賃 ４００円",
+      "start_time": "00:09:05,320"
+    },
+    {
+      "end_time": "00:10:49,960",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "text": "台所"
+          },
+          "type": 0,
+          "unfinished": true
+        }
+      ],
+      "lineno": 17,
+      "orig_line": "台所",
+      "start_time": "00:10:48,460"
+    },
+    {
+      "end_time": "00:12:02,450",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "text": "引越のヘラジカ"
+          },
+          "type": 0,
+          "unfinished": true
+        }
+      ],
+      "lineno": 18,
+      "orig_line": "引越のヘラジカ",
+      "start_time": "00:11:57,070"
+    },
+    {
+      "end_time": "00:15:21,690",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "text": "天体の不思議"
+          },
+          "type": 0,
+          "unfinished": true
+        }
+      ],
+      "lineno": 19,
+      "orig_line": "天体の不思議",
+      "start_time": "00:15:20,690"
+    },
+    {
+      "end_time": "00:15:22,690",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "text": "乃々香"
+          },
+          "type": 0,
+          "unfinished": true
+        }
+      ],
+      "lineno": 20,
+      "orig_line": "乃々香",
+      "start_time": "00:15:21,690"
+    },
+    {
+      "end_time": "00:16:37,140",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "text": "ボートで中島へ"
+          },
+          "type": 0,
+          "unfinished": true
+        }
+      ],
+      "lineno": 21,
+      "orig_line": "ボートで中島へ",
+      "start_time": "00:16:31,680"
+    },
+    {
+      "end_time": "00:17:00,420",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "text": "霧弥湖温泉ガイドマップ"
+          },
+          "type": 0,
+          "unfinished": true
+        }
+      ],
+      "lineno": 22,
+      "orig_line": "霧弥湖温泉ガイドマップ",
+      "start_time": "00:16:56,910"
+    },
+    {
+      "end_time": "00:17:24,060",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "text": "北海道"
+          },
+          "type": 0,
+          "unfinished": true
+        }
+      ],
+      "lineno": 23,
+      "orig_line": "北海道",
+      "start_time": "00:17:17,720"
+    },
+    {
+      "end_time": "00:20:45,140",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "text": "立入禁止"
+          },
+          "type": 0,
+          "unfinished": true
+        }
+      ],
+      "lineno": 24,
+      "orig_line": "立入禁止",
+      "start_time": "00:20:42,680"
+    },
+    {
+      "end_time": "00:22:58,230",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "text": "エンディング主題歌『星屑のインターリュード』"
+          },
+          "type": 0,
+          "unfinished": true
+        }
+      ],
+      "lineno": 25,
+      "orig_line": "エンディング主題歌『星屑のインターリュード』",
+      "start_time": "00:22:54,230"
+    },
+    {
+      "end_time": "00:23:33,180",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "text": "古宮乃々香"
+          },
+          "type": 0,
+          "unfinished": true
+        }
+      ],
+      "lineno": 26,
+      "orig_line": "古宮乃々香",
+      "start_time": "00:23:31,970"
+    },
+    {
+      "end_time": "00:23:41,980",
+      "fragments": [
+        {
+          "checked": false,
+          "ignore": false,
+          "inner": {
+            "text": "「ふたりの約束」"
+          },
+          "type": 0,
+          "unfinished": true
+        }
+      ],
+      "lineno": 27,
+      "orig_line": "「ふたりの約束」",
+      "start_time": "00:23:38,480"
+    }
+  ],
+  "version": 0
+}
