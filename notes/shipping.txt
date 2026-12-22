@@ -1,0 +1,7 @@
+- hardsub videos for distribution/streaming
+- softsub ASS files (for mpv)
+- PDF files (auxiliary materials):
+  - story introduction
+  - character introduction
+  - outlines
+  - written texts
